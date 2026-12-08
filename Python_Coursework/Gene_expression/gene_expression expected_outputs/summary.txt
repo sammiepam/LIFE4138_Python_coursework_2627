@@ -1,0 +1,26 @@
+
+ A_vs_D_significant.tsv 
+gene_count: 6397
+max_log2: 22.00286
+min_log2: -25.32855
+range_log2: 47.33141
+median_log2: -0.03010355
+upregulated: 365
+downregulated: 651
+max_p: 1.0
+min_p: 1.7582790000000002e-206
+median_p: 0.297191
+significant_genes: 1016
+
+ A_vs_B_significant.tsv 
+gene_count: 6397
+max_log2: 20.89575
+min_log2: -25.53405
+range_log2: 46.4298
+median_log2: -0.03192222
+upregulated: 60
+downregulated: 215
+max_p: 1.0
+min_p: 5.698336e-12
+median_p: 0.4984292
+significant_genes: 275
